@@ -1,0 +1,262 @@
+{
+  "project": "Uptown Chicago 3D",
+  "coordinate_system": "meters, right-handed, ground Z=0, origin at center of each model footprint",
+  "packs": [
+    {
+      "slug": "wilson-station",
+      "name": "Wilson Station",
+      "glb": "wilson-station.glb",
+      "glb_bytes": 8193292,
+      "glb_mb": 7.81,
+      "meshes": 351,
+      "triangles": 1845576,
+      "vertices": 3307594,
+      "materials": 215,
+      "dimensions_m": {
+        "x": 199.89,
+        "y": 1920.88,
+        "z": 29.25
+      },
+      "release_archive": "uptown-chicago-hero-blends.zip"
+    },
+    {
+      "slug": "cta-5000-train",
+      "name": "CTA 5000",
+      "glb": "cta-5000-train.glb",
+      "glb_bytes": 79736,
+      "glb_mb": 0.08,
+      "meshes": 1,
+      "triangles": 9320,
+      "vertices": 10346,
+      "materials": 13,
+      "dimensions_m": {
+        "x": 14.63,
+        "y": 2.87,
+        "z": 3.65
+      },
+      "release_archive": "uptown-chicago-transit-vehicles-blends.zip"
+    },
+    {
+      "slug": "cta-bus",
+      "name": "CTA Bus",
+      "glb": "cta-bus.glb",
+      "glb_bytes": 117660,
+      "glb_mb": 0.11,
+      "meshes": 27,
+      "triangles": 16055,
+      "vertices": 16271,
+      "materials": 15,
+      "dimensions_m": {
+        "x": 18.34,
+        "y": 8.24,
+        "z": 3.22
+      },
+      "release_archive": "uptown-chicago-transit-vehicles-blends.zip"
+    },
+    {
+      "slug": "lawrence-landmarks",
+      "name": "Lawrence Landmarks",
+      "glb": "lawrence-landmarks.glb",
+      "glb_bytes": 4863240,
+      "glb_mb": 4.64,
+      "meshes": 195,
+      "triangles": 431202,
+      "vertices": 797391,
+      "materials": 163,
+      "dimensions_m": {
+        "x": 266.34,
+        "y": 146.4,
+        "z": 57.32
+      },
+      "release_archive": "uptown-chicago-hero-blends.zip"
+    },
+    {
+      "slug": "truman-broadway",
+      "name": "Truman & Broadway",
+      "glb": "truman-broadway.glb",
+      "glb_bytes": 7123012,
+      "glb_mb": 6.79,
+      "meshes": 224,
+      "triangles": 851436,
+      "vertices": 1674555,
+      "materials": 300,
+      "dimensions_m": {
+        "x": 2376.92,
+        "y": 811.51,
+        "z": 33.26
+      },
+      "release_archive": "uptown-chicago-hero-blends.zip"
+    },
+    {
+      "slug": "sheridan-corridor",
+      "name": "Sheridan Corridor",
+      "glb": "sheridan-corridor.glb",
+      "glb_bytes": 6635916,
+      "glb_mb": 6.33,
+      "meshes": 265,
+      "triangles": 1160950,
+      "vertices": 1517080,
+      "materials": 285,
+      "dimensions_m": {
+        "x": 598.01,
+        "y": 1364.5,
+        "z": 89.92
+      },
+      "release_archive": "uptown-chicago-hero-blends.zip"
+    },
+    {
+      "slug": "wilson-broadway-se",
+      "name": "Wilson & Broadway SE",
+      "glb": "wilson-broadway-se.glb",
+      "glb_bytes": 5509644,
+      "glb_mb": 5.25,
+      "meshes": 63,
+      "triangles": 218331,
+      "vertices": 460827,
+      "materials": 328,
+      "dimensions_m": {
+        "x": 190.32,
+        "y": 272.87,
+        "z": 25.19
+      },
+      "release_archive": "uptown-chicago-hero-blends.zip"
+    },
+    {
+      "slug": "broadway-4600-block",
+      "name": "Broadway 4600 Block",
+      "glb": "broadway-4600-block.glb",
+      "glb_bytes": 4790924,
+      "glb_mb": 4.57,
+      "meshes": 103,
+      "triangles": 153733,
+      "vertices": 310617,
+      "materials": 79,
+      "dimensions_m": {
+        "x": 62.62,
+        "y": 74.4,
+        "z": 36.65
+      },
+      "release_archive": "uptown-chicago-hero-blends.zip"
+    },
+    {
+      "slug": "chicago-street-vehicles",
+      "name": "Chicago Street Vehicles",
+      "glb": "chicago-street-vehicles.glb",
+      "glb_bytes": 781968,
+      "glb_mb": 0.75,
+      "meshes": 257,
+      "triangles": 92046,
+      "vertices": 83760,
+      "materials": 30,
+      "dimensions_m": {
+        "x": 51.99,
+        "y": 23.27,
+        "z": 3.43
+      },
+      "release_archive": "uptown-chicago-transit-vehicles-blends.zip"
+    }
+  ],
+  "blends": [
+    {
+      "file": "uptown-chicago-hero-blends.zip",
+      "bytes": 967219770,
+      "mb": 922.41
+    },
+    {
+      "file": "uptown-chicago-master-scene-clean.blend.zip",
+      "bytes": 1244460587,
+      "mb": 1186.81
+    },
+    {
+      "file": "uptown-chicago-midground-blends.zip",
+      "bytes": 42451496,
+      "mb": 40.48
+    },
+    {
+      "file": "uptown-chicago-transit-vehicles-blends.zip",
+      "bytes": 1733539,
+      "mb": 1.65
+    }
+  ],
+  "repo": "dud8/uptown-chicago-3d",
+  "release_tag": "v1.0.0",
+  "stills": [
+    {
+      "slug": "sunrise",
+      "label": "Sunrise",
+      "group": "time",
+      "file": "sunrise.webp"
+    },
+    {
+      "slug": "noon",
+      "label": "Noon",
+      "group": "time",
+      "file": "noon.webp"
+    },
+    {
+      "slug": "wilson_blue_hour",
+      "label": "Blue Hour",
+      "group": "time",
+      "file": "wilson_blue_hour.webp"
+    },
+    {
+      "slug": "midnight",
+      "label": "Midnight",
+      "group": "time",
+      "file": "midnight.webp"
+    },
+    {
+      "slug": "wireframe",
+      "label": "Wireframe",
+      "group": "pass",
+      "file": "wireframe.webp"
+    },
+    {
+      "slug": "clay_ao",
+      "label": "Clay AO",
+      "group": "pass",
+      "file": "clay_ao.webp"
+    },
+    {
+      "slug": "materials",
+      "label": "Materials",
+      "group": "pass",
+      "file": "materials.webp"
+    },
+    {
+      "slug": "practicals",
+      "label": "Practicals",
+      "group": "pass",
+      "file": "practicals.webp"
+    },
+    {
+      "slug": "summer",
+      "label": "Summer",
+      "group": "season",
+      "file": "summer.webp"
+    },
+    {
+      "slug": "autumn",
+      "label": "Autumn",
+      "group": "season",
+      "file": "autumn.webp"
+    },
+    {
+      "slug": "rain_dusk",
+      "label": "Rain",
+      "group": "season",
+      "file": "rain_dusk.webp"
+    },
+    {
+      "slug": "winter_snow",
+      "label": "Winter",
+      "group": "season",
+      "file": "winter_snow.webp"
+    }
+  ],
+  "videos": {
+    "showcase_4k": "uptown_chicago_4k_showcase.mp4",
+    "loop_1080p_mp4": "uptown_chicago_1080p_loop.mp4",
+    "loop_1080p_webm": "uptown_chicago_1080p_loop.webm"
+  }
+}
