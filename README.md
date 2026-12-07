@@ -2,7 +2,7 @@
 
 3D models and renders of Uptown, Chicago.
 
-![Wilson Station at blue hour](previews/wilson_blue_hour.webp)
+![Uptown in winter snow](previews/winter_snow.webp)
 
 ## Models
 
@@ -46,8 +46,8 @@
 | Sunrise | Noon |
 | ![Summer](previews/summer.webp) | ![Autumn](previews/autumn.webp) |
 | Summer | Autumn |
-| ![Rain at dusk](previews/rain_dusk.webp) | ![Winter snow](previews/winter_snow.webp) |
-| Rain at dusk | Winter snow |
+| ![Rain at dusk](previews/rain_dusk.webp) | ![Blue hour](previews/wilson_blue_hour.webp) |
+| Rain at dusk | Blue hour |
 
 ![Midnight](previews/midnight.webp)
 
